@@ -1,5 +1,7 @@
 # DavCoins
 
+<img src="assets/dav-coins-icon.webp" width="96" height="96" alt="DavCoins icon">
+
 **Source preview. No stable binary is published.** Reward validation is still in progress; use a staging economy rather than a production economy.
 
 Configurable coin payouts from eligible mob kills and ore mining, with optional PvP rewards.
